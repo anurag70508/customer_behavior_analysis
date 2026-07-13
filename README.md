@@ -122,56 +122,26 @@ Data-Analytics-Project/
 │   └── cleaned/
 │
 ├── notebooks/
-│   └── EDA.ipynb
+│   └── customer_shopping_behavior_analysis.ipynb
 │
 ├── sql/
-│   └── queries.sql
+│   └── customer_behavior.sql
 │
 ├── powerbi/
-│   └── dashboard.pbix
+│   └── customer_behavior_dashboard.pbix
 │
 ├── report/
 │   └── Report.pdf
 │
 ├── presentation/
-│   └── Gamma_Presentation.pdf
+│   └── Customer-Shopping-Behavior-Analysis.pptx
 │
 ├── images/
-│   └── dashboard.png
+│   └── customer_shopping_behavior_powerBi_dashbord_snapshot.png
 │
 ├── requirements.txt
 └── README.md
 ```
-
----
-
-## How to Run
-
-1. Clone the repository.
-
-```bash
-git clone <repository-link>
-```
-
-2. Install the required Python libraries.
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Open the Jupyter Notebook.
-
-```bash
-jupyter notebook
-```
-
-4. Run the notebook to perform EDA and data cleaning.
-
-5. Execute the SQL queries in PostgreSQL, MySQL, or SQL Server.
-
-6. Open the Power BI dashboard (`.pbix`) to explore interactive visualizations.
-
----
 
 ## Skills Demonstrated
 
